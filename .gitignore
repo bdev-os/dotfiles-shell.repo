@@ -1,0 +1,36 @@
+# ==============================================================================
+#  🛡️ BRACODEV DOTFILES — .gitignore
+# ==============================================================================
+
+# Variables de entorno y secretos locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*id_ed25519*
+*id_rsa*
+
+# Módulos privados (clientes, servidores e infraestructura personal)
+# (En tu fork privado, comenta esta línea para versionarlos)
+bash/private.d/
+.bash_aliases.private.d/
+
+# Reportes locales de hardware y almacenamiento
+docs/*.md
+!docs/.gitkeep
+
+# Respaldos automáticos generados por instaladores
+*.bak
+*.bak.*
+*~
+*.swp
+*.tmp
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.Trash-*
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
